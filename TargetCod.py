@@ -1,0 +1,14 @@
+# ba_meta require api 9
+import base64
+import zlib
+
+import babase
+
+_ns = {'__name__': __name__ + '.core'}
+exec(zlib.decompress(base64.b85decode('c-pmDZExE+68^4VLG+8Ho~x4`J4pk0aY@eEU0gTqZBi^2PC(ESZSx{iT8VP%E%M)QNa~fA)GW|70$C>c3_0&J%sP#C2;+4w@|0qX*e;1vfe7cZAcDm_v#eq)&dRs{Wic<`MM?s?BEgfjmZZcXVSH1Px#Wimz9Ko>j}ghxDrfaz7En%$@vOZzVymNdFy`$D<2%Z8%lh}?=JNB0dwh9)|MSP&y9*SuKrAznj*!Tci0aq!@%V`5=&Oa`V`p1NqtL!Uj(xX951)PCAK%O-3wwlMKt2~=$PP$&ca#gt18TdY0-8`-AQSYEPfjn#5Bbf)zfss^5W7w({gW#2O)9}>(`gO9Ne98tM9@@WKbI$-UY<$F=Rw?-l1RaRQpY{Js(1Wp5E$fXrVo3aE9k_pp+P>pX}-~W<{QQ5X@gG~8<tXZ&?1Ty)IV>CC>lhr;@#>*VXscqiTz^RzIRFO>SUNE+eosSDk~*_;`<8AzHy#h{#4Mcgub6DGrP(Lp_FSQqm^}zFC~EXp<XQO^7?vldylU_e)#w+*t+9;{%nMNZ>FBpnQMKzyj^@~EjX1^<8$>qbuH`q<L%AQKjQx^euoA2oybELU&S2#H)p}qyX!3xwq@b0*f?wYob)m2Vow)nznnaxb)2H75!xfhk>RQy6Lgn3?hB9-Bo#CS;0=i~YFSoD*9b>33F~bf7rpxd-Nu|=DDedA4FDjLcqB=@Am(ef@itUA_3>S`kgXBR7>7-Oj03QdI<TwB$d5WDJ;*~g*s7)rBE<^1FX5p<a|yGLihs8al%JZYS_a215hbe`+0%Yj+e|KN1|=!Ui&JCW4g`Gdc1$>KwH=riCV`CZP7sImLPy9TVn7D7@B$bW#v#fbV9R<pC2&arEYj9n?`W2hja;_2y{~fa#Y0~!(l6+1iGH!Y6!v9_qmd##)UsP;UI3O>P;-iJy^wwhXd=);eE|<ODoNqsPL+{7(Cm%~3;@TixKD@(w(v~F0Vi>iC#JmPlx-L%5l&LrR$5t^jXZ_&KFQ~AjEC{FhhtvQ+R@#LrW#}^LUKE`8x8fa^Q=G(QIEio@HWoGsMr=ivk;`(Fr)Ty{sM`LLQAsp1GXpmidZHb(=X+mlvZ<nL{>DCh^4W5`SiH-3qP0MA;FI==yM^aOvRBENJ|?Y-jSrr#?4RX4iE=B#>bBhF}O#RTBmBwzO;Td)GN)w`y`*gKz*TA>>LqJ;*3ci<}G<kXTVti37+FD0TaZ5wDi;|0($e41tg;Lu{S%O3bru=*P3gY_s-*xWl2O1^QCn558z17o<up-I9D;RUZnsut;Y^xd74V`X`*xK1ILR(8qp1u9`nNVS_^8i_q*jQT+`6QE8PqXsO4W)+kZ7z-*8~1b1chAh-(oIAQKh9V<*<*l?!TU<&bK!;kYeB2jd_DlvJ*^J3RtYyVOA~R7gAxGBWWLOo3MGiMFV9K&~7EHm_GMHN5SkM+u?Vtx^hY0zVE-uMy0*mE5n2hN4T|SV2U<0`MIb0y>UN)3~T~hB4zzVC(>?wGrWULW|a(bX~Cp>a&S&%xo#!Yz0ic_t8JlY=+*Vh;lOwxdtkYV^P#4kbDI+Dm2yMp&dqmd64g1u2W$np#cLq7EA4TPg8JiSsDdTwh=%w_9vY?jq{IMM>bZ2%kd&y*$}H#<gpEcMKqd>3_FVAblxZ!>*<<p$$_9>!~m1EWZLwrFxun=#0=$Xn<MlNoy<Cg;6v4F@(YKVcb2WFG?gCq$6f3@;}Md7#x7e-BDMjM>KJcO-1p9!_Og~;Xsd>XmRZ%%b&fi~PeUB%zFEDFkfWmf2x0BP7@UCQ5!7-0#dkYy45{)J>TIiY0;)N5WxhVWRl3t`^rTGRJMYM1T2pckm5&bUmCho%7WVP{eo&|FK-kn?S=E1E`HiIjLDl0~uM{Weu;ygiCrG1CS4Lvn9jj@`1X+P}@6(+Ay>bJNAlS~VR{U7yLd5*LMUa1@3CQgXWHauL8sjO<O-%z-b_bCIdNI2z5;S}3_I#1T_fR8Yu+peFuk7lYo?oXXIn$SyDu34Uklx!gwr<xws_?t}PQya~$Z2|*7u|x_?8RPJ(`gN5b!~mr$hOpMCPZm=P1UwiRh)|=SG9@g0=w)Bm9|0;%BC^~sA%oi-Cmr?a=ZxqW~XNq4~~JV3N*&o@ljV^6*8*JPIun5{x-V?BOyI-$VHs%!u(#A)+yOtJn(;2D;n0PYciuQS5`isLWHe`bYhrK{Ki-yFDD|boolYHRvME7CLKRvb>{Z21vz8J=&H+`+1{2qrE4hEx2h)ZxY6}~ftR}V^2+tcrFbz>m7H%$y2;?{?bEY->*}As1?lgXi>j{ZWo5x8N6Ko=J<6i}0j&|#UXwv5esA!fo<a;eb^Eemf3zxXa<IN>1VnjT`u=@K+}B)UaY*Rg&i=@Ot&UYk!LjX<L&@U1iSleRD9W+#56TiMi?O;MRS$PioW6Gg()4^)gv|P-+U4!vN3gA^^*1)_f5Ckl?OWy0Dr~5$Uo%*|dGlt$!3RNsa111Qqao7&UD{IgDayg0?Mw+ENpPBT4wmG&9sm`AO%$(4gvyKM@*24OUGv&#XB)TBvI^2;<`uLa?YKZ}PSi2b`adw(!w~')).decode('utf-8'), _ns)
+
+
+# ba_meta export babase.Plugin
+class TargetCod(babase.Plugin):
+    def on_app_running(self):
+        _ns['start']()
